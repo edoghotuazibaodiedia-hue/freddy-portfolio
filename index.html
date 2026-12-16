@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freddy</title>
+    <link rel="stylesheet" href="./styles/inherit.css">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <h2>Freddy</h2>
+            <nav>
+                <p id="homeLink" class="activeLink">HOME</p>
+                <p id="aboutLink">ABOUT</p>
+                <p id="skillsLink">SKILLS</p>
+                <p id="projectLink">PROJECT</p>
+                <p id="contactLink">CONTACT</p>
+            </nav>
+        </div>
+
+        <menu id="menuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </menu>
+
+    </header>
+
+    <aside id="sideNav">
+        <img src="./images/x.webp" alt="close_icon" id="closeIcon" onclick="hideSideNav()">
+
+        <div class="menu">
+            <p id="sideHomeLink" class="activeSideNav">HOME</p>
+            <p id="sideAboutLink">ABOUT</p>
+            <p id="sideSkillsLink">SKILLS</p>
+            <p id="sideProjectLink">PROJECT</p>
+            <p id="sideContactLink">CONTACT</p>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <main>
+
+        <div class="hero-section-container" id="heroSection">
+            <div class="hero-contents">
+                <p>FRONTEND DEVELOPER</p>
+                <h1> Hello, I'm Freddy. <br>I build clean, <span>thoughtful</span><br>web experiences.</h1>
+                <p class="hero-description">
+                    I build responsive, user-friendly websites using HTML, CSS and JavaScript.
+                </p>
+
+                <div class="actionButtons">
+                    <button id="viewBtn" onclick="window.location.href='projects.html'">View Projects <img
+                            src="./images/arrow-right.webp" alt="arrow-right_img"></button>
+                    <button id="contactBtn" onclick="window.location.href='https://wa.me/2349131222864'">Contact
+                        Me</button>
+                </div>
+            </div>
+
+            <div class="user-image-container">
+                <img src="./images/user-image.webp" alt="user_img" height="200px">
+            </div>
+        </div>
+
+        <!-- ABOUT CONTAINER -->
+
+        <div class="about-container" id="aboutContainer">
+
+            <div class="about-content">
+                <p class="sectionHead">ABOUT ME</p>
+                <h3>I'm Freddy, a Frontend <span>Developer.</span></h3>
+                <p id="aboutDescription">I enjoy writing clean code, solving problems and
+                    continuously learning new technologies. My goal is to grow
+                    as a developer and contribute to meaningful projects in the
+                    tech community
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="./images/frontendImage.webp" alt="about_img">
+            </div>
+        </div>
+
+        <!-- APPROACH CONTAINER -->
+
+        <div class="approachContainer">
+            <div class="approachBox">
+                <div class="approachBar"></div>
+                <div class="approachContent">
+                    <h4>My approach</h4>
+                    <p>Learn continuously. Build intentionally. Improve consistently</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SKILLS CONTAINER -->
+
+        <div class="skillsContainer" id="skillsContainer">
+            <div class="skillsContents">
+                <p class="sectionHead">MY SKILLS</p>
+                <h3>Technologies I Work With</h3>
+                <p>A focused set of tools I use to build modern web applications</p>
+            </div>
+
+            <div class="skillContainerImages">
+                <div class="skillsImages">
+                    <div class="imageBox">
+                        <img src="./images/html5_logo.webp" alt="html5_logo" height="100px" loading="lazy">
+                        <p>HTML</p>
+                    </div>
+                </div>
+
+                <div class="skillsImages">
+                    <div class="imageBox">
+                        <img src="./images/css3_logo.webp" alt="CSS_logo" height="100px" loading="lazy">
+                        <p>CSS</p>
+                    </div>
+                </div>
+
+                <div class="skillsImages">
+                    <div class="imageBox">
+                        <img src="./images/javascript_logo.webp" alt="javascript_logo" height="100px" loading="lazy">
+                        <p>JavaScript</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROJECTS CONTAINER -->
+
+        <div class="projects-container" id="projectContainer">
+
+            <p class="sectionHead">MY PROJECTS</p>
+            <div class="projectHead">
+                <div class="headContents">
+                    <h3>Featured Projects</h3>
+                    <p id="selection">A selection of my recent work</p>
+                </div>
+                <button onclick="window.location.href='projects.html'">
+                    View all projects
+                    <img src="./images/orange-right-arrow.webp" alt="orange_arrow" loading="lazy">
+                </button>
+            </div>
+
+
+            <div class="parentProjectContainer">
+                <div class="allProjectContainer">
+                    <!-- PROJECT ONE -->
+
+                    <div class="projectContents">
+                        <img src="./images/projects/CSI_project.webp" alt="project_image" class="projectImage"
+                            loading="lazy">
+                        <div class="projectTextBox">
+                            <h4>Department Payment Tracker</h4>
+                            <p>A simple and efficient web app for managing
+                                department payments
+                            </p>
+                            <button onclick="window.location.href='projects.html'">
+                                View Project
+                                <img src="./images/orange-right-arrow.webp" alt="orange-right-arrow" loading="lazy">
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT TWO -->
+
+                    <div class="projectContents">
+                        <img src="./images/projects/Stephens_Band_img.webp" alt="project_image" class="projectImage"
+                            loading="lazy">
+                        <div class="projectTextBox">
+                            <h4>Music Ministry Landing Page</h4>
+                            <p>A church music ministry landing page featuring ministry information, team profiles and
+                                testimonials
+                            </p>
+                            <button onclick="window.location.href='projects.html'">
+                                View Project
+                                <img src="./images/orange-right-arrow.webp" alt="orange-right-arrow" loading="lazy">
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <div class="allApproachContainer">
+            <p class="sectionHead">MY APPROACH</p>
+
+            <h3>How i bring <span>ideas</span> to life.</h3>
+            <p id="approachDescription">
+                I believe every good digital experience starts with understanding the problem.
+            </p>
+
+            <div class="approachContainer">
+                <div class="approachContentBox">
+                    <img src="./images/lighthouse.webp" alt="appraoch_icon" loading="lazy">
+                    <div class="approachContents">
+                        <h4>Understand</h4>
+                        <p>Identify the problem and requirements</p>
+                    </div>
+                </div>
+
+                <div class="approachContentBox">
+                    <img src="./images/square-chart-gantt.webp" alt="appraoch_icon" loading="lazy">
+                    <div class="approachContents">
+                        <h4>Plan</h4>
+                        <p>Organize the structure and user experience</p>
+                    </div>
+                </div>
+
+                <div class="approachContentBox">
+                    <img src="./images/code-xml.webp" alt="appraoch_icon" loading="lazy">
+                    <div class="approachContents">
+                        <h4>Develop</h4>
+                        <p>Build with clean HTML, CSS and JavaScript</p>
+                    </div>
+                </div>
+
+                <div class="approachContentBox">
+                    <img src="./images/circle-check.webp" alt="appraoch_icon" loading="lazy">
+                    <div class="approachContents">
+                        <h4>Refine</h4>
+                        <p>Test, improve and make the experience responsive.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CALL TO ACTION CONTAINER -->
+
+        <div class="cta">
+            <h3>Have something in mind?</h3>
+            <p>
+                I'm always interested in commecting with people, exploring
+                ideas and working on meaningful projects.
+            </p>
+            <button onclick="window.location.href='https://wa.me/2349131222864'">
+                Get in touch
+                <img src="./images/white-arrow.webp" alt="right-arrow_icon" loading="lazy">
+            </button>
+        </div>
+
+        <footer>
+            <div class="leftContents">
+                <h4>Freddy <span>.</span></h4>
+                <p>&copy; 2026 Freddy. All Rights Reserved.</p>
+            </div>
+
+            <div class="socialContainer">
+                <div class="socialHandles">
+                    <img src="./images/mail.webp" alt="social_icon" loading="lazy">
+                    <p>Email</p>
+                </div>
+
+                <div class="socialHandles">
+                    <img src="./images/github_icon.webp" alt="social_icon" height="25px" loading="lazy">
+                    <p>GitHub</p>
+                </div>
+
+                <div class="socialHandles">
+                    <img src="./images/linked_icon.webp" alt="social_icon" height="25px" loading="lazy">
+                    <p>LinkedIn</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="./script/nav.js"></script>
+</body>
+
+</html>

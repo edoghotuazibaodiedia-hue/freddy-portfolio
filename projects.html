@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="stylesheet" href="./styles/inherit.css">
+    <link rel="stylesheet" href="./styles/project.css">
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h2>Freddy</h2>
+            <div class="actionLink">
+                <p class="home" onclick="window.location.href='index.html'">Back to home</p>
+                <button id="resumeBtn">
+                    <img src="./images/download.webp" alt="download_icon">
+                    Download Resume
+                </button>
+            </div>
+        </div>
+
+    </header>
+
+    <aside id="sideNav">
+        <img src="./images/x.webp" alt="close_icon" id="closeIcon" onclick="hideSideNav()">
+
+        <div class="menu">
+            <p id="sideAboutLink">ABOUT</p>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+
+        <section class="heroProject">
+            <div class="projectHead">
+                <h3>My <span>Projects</span></h3>
+                <p>A collection of projects I've built to sharpen my skills, solve
+                    real problems and explore new ideas.
+                </p>
+            </div>
+
+            <div class="filterContainer">
+                <div class="filterBox">
+                    <button class="button activeFilter" id="allFilterBtn">All</button>
+                    <button class="button" id="responsiveFilterBtn">Responsive</button>
+                    <button class="button" id="dateFilterBtn">Data</button>
+                    <button class="button" id="uiBtn">UI/UX</button>
+                </div>
+            </div>
+
+            <div class="projectContainer">
+                <div class="projectDisplayContainer" id="projectDisplayContainer">
+
+                    <div class="projectBox">
+                        <img src="./images/projects/CSI_project.webp" alt="projectOne" class="projectImage">
+                        <h4>Department Payment Tracker</h4>
+                        <p>
+                            A minimalist app to track payment, calculate total and generate report
+                        </p>
+
+                        <div class="toolsContainer">
+                            <button>
+                                <span></span>
+                                HTML
+                            </button>
+
+                            <button>
+                                <span></span>
+                                CSS
+                            </button>
+
+                            <button>
+                                <span></span>
+                                JavaScript
+                            </button>
+                        </div>
+
+                        <button class="viewBtn">
+                            <img src="./images/white-arrow.webp" alt="view_icon">
+                            View LIve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+        <footer>
+            <div class="leftContents">
+                <h4>Freddy <span>.</span></h4>
+                <p>&copy; 2026 Freddy. All Rights Reserved.</p>
+            </div>
+
+            <div class="socialContainer">
+                <div class="socialHandles">
+                    <img src="./images/mail.webp" alt="social_icon">
+                    <p>Email</p>
+                </div>
+
+                <div class="socialHandles">
+                    <img src="./images/github_icon.webp" alt="social_icon" height="25px">
+                    <p>GitHub</p>
+                </div>
+
+                <div class="socialHandles">
+                    <img src="./images/linked_icon.webp" alt="social_icon" height="25px">
+                    <p>LinkedIn</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="./script/project.js"></script>
+    <script src="./script/resume.js"></script>
+    <script src="./script/nav.js"></script>
+</body>
+
+</html>
