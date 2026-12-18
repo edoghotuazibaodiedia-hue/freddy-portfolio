@@ -76,6 +76,19 @@ const projects = [
         hasData: false,
         isUI : true
     },
+
+    {
+        id: 7,
+        title: "To-Do List Applciation",
+        description: "A simple task management app built with HTML, CSS, and JavaScript, featuring task creation, editing, deletion, completion tracking, and Local Storage persistence.",
+        image : "images/projects/todo_list_project.webp",
+        technologies : ["HTML", "CSS", "JavaScript"],
+        liveUrl : "https://edoghotuazibaodiedia-hue.github.io/todo-list-app/",
+        gitHubUrl : "https://github.com/edoghotuazibaodiedia-hue/todo-list-app",
+        isResponsive : true,
+        hasData: true,
+        isUI : true
+    },
 ]
 
 const allFilterBtn = document.getElementById("allFilterBtn")
